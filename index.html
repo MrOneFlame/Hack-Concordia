@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Compass Quiz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="quiz-container">
+      <h1>Privacy Check</h1>
+      <div id="score-display">
+        Current Privacy Score: <span id="current-score">10</span>
+      </div>
+
+      <div id="question-area"></div>
+
+      <button id="confirm-btn" disabled>Confirm Answer</button>
+
+      <div id="feedback-box" class="hidden">
+        <p id="feedback-text"></p>
+      </div>
+
+      <button id="next-btn" class="hidden">Next Question</button>
+
+      <div id="results-page" class="hidden">
+        <h2>Quiz Complete!</h2>
+        <p id="final-advice"></p>
+          <!-- Chart container -->
+    <div id="chart-container">
+        <canvas id="scoreChart"></canvas>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <footer>
+      <p>Made by Jassim Hussain Mahmood / Arnauld Kabore</p>
+    </footer>
+  </body>
+</html>
